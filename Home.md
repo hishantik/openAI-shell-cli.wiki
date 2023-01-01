@@ -1,1 +1,1 @@
-Welcome to the openAI-shell-cli wiki!
+# Welcome to the openAI-shell-cli wiki!
